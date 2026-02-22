@@ -1,0 +1,306 @@
+[
+    {
+        "label": "StateGraph",
+        "importPath": "langgraph.graph",
+        "description": "langgraph.graph",
+        "isExtraImport": true,
+        "detail": "langgraph.graph",
+        "documentation": {}
+    },
+    {
+        "label": "END",
+        "importPath": "langgraph.graph",
+        "description": "langgraph.graph",
+        "isExtraImport": true,
+        "detail": "langgraph.graph",
+        "documentation": {}
+    },
+    {
+        "label": "TypedDict",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "ChatOllama",
+        "importPath": "langchain_community.chat_models",
+        "description": "langchain_community.chat_models",
+        "isExtraImport": true,
+        "detail": "langchain_community.chat_models",
+        "documentation": {}
+    },
+    {
+        "label": "SystemMessage",
+        "importPath": "langchain_core.messages",
+        "description": "langchain_core.messages",
+        "isExtraImport": true,
+        "detail": "langchain_core.messages",
+        "documentation": {}
+    },
+    {
+        "label": "HumanMessage",
+        "importPath": "langchain_core.messages",
+        "description": "langchain_core.messages",
+        "isExtraImport": true,
+        "detail": "langchain_core.messages",
+        "documentation": {}
+    },
+    {
+        "label": "os",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "os",
+        "description": "os",
+        "detail": "os",
+        "documentation": {}
+    },
+    {
+        "label": "json",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "json",
+        "description": "json",
+        "detail": "json",
+        "documentation": {}
+    },
+    {
+        "label": "AsyncExitStack",
+        "importPath": "contextlib",
+        "description": "contextlib",
+        "isExtraImport": true,
+        "detail": "contextlib",
+        "documentation": {}
+    },
+    {
+        "label": "asynccontextmanager",
+        "importPath": "contextlib",
+        "description": "contextlib",
+        "isExtraImport": true,
+        "detail": "contextlib",
+        "documentation": {}
+    },
+    {
+        "label": "ClientSession",
+        "importPath": "mcp",
+        "description": "mcp",
+        "isExtraImport": true,
+        "detail": "mcp",
+        "documentation": {}
+    },
+    {
+        "label": "StdioServerParameters",
+        "importPath": "mcp",
+        "description": "mcp",
+        "isExtraImport": true,
+        "detail": "mcp",
+        "documentation": {}
+    },
+    {
+        "label": "stdio_client",
+        "importPath": "mcp.client.stdio",
+        "description": "mcp.client.stdio",
+        "isExtraImport": true,
+        "detail": "mcp.client.stdio",
+        "documentation": {}
+    },
+    {
+        "label": "StructuredTool",
+        "importPath": "langchain_core.tools",
+        "description": "langchain_core.tools",
+        "isExtraImport": true,
+        "detail": "langchain_core.tools",
+        "documentation": {}
+    },
+    {
+        "label": "create_model",
+        "importPath": "pydantic",
+        "description": "pydantic",
+        "isExtraImport": true,
+        "detail": "pydantic",
+        "documentation": {}
+    },
+    {
+        "label": "Field",
+        "importPath": "pydantic",
+        "description": "pydantic",
+        "isExtraImport": true,
+        "detail": "pydantic",
+        "documentation": {}
+    },
+    {
+        "label": "BaseModel",
+        "importPath": "pydantic",
+        "description": "pydantic",
+        "isExtraImport": true,
+        "detail": "pydantic",
+        "documentation": {}
+    },
+    {
+        "label": "FastAPI",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "MCPClientService",
+        "importPath": "client.mcp_client",
+        "description": "client.mcp_client",
+        "isExtraImport": true,
+        "detail": "client.mcp_client",
+        "documentation": {}
+    },
+    {
+        "label": "create_graph",
+        "importPath": "client.graph",
+        "description": "client.graph",
+        "isExtraImport": true,
+        "detail": "client.graph",
+        "documentation": {}
+    },
+    {
+        "label": "FastMCP",
+        "importPath": "mcp.server.fastmcp",
+        "description": "mcp.server.fastmcp",
+        "isExtraImport": true,
+        "detail": "mcp.server.fastmcp",
+        "documentation": {}
+    },
+    {
+        "label": "requests",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "requests",
+        "description": "requests",
+        "detail": "requests",
+        "documentation": {}
+    },
+    {
+        "label": "AgentState",
+        "kind": 6,
+        "importPath": "client.graph",
+        "description": "client.graph",
+        "peekOfCode": "class AgentState(TypedDict):\n    input: str\n    output: Optional[str]\ndef create_graph(tools):\n    # 1. Initialize LLM\n    llm = ChatOllama(model=\"llama3\", temperature=0)\n    # 2. Bind the fetched tools to the LLM\n    llm_with_tools = llm.bind_tools(tools)\n    # --- Nodes ---\n    async def tool_agent(state: AgentState):",
+        "detail": "client.graph",
+        "documentation": {}
+    },
+    {
+        "label": "create_graph",
+        "kind": 2,
+        "importPath": "client.graph",
+        "description": "client.graph",
+        "peekOfCode": "def create_graph(tools):\n    # 1. Initialize LLM\n    llm = ChatOllama(model=\"llama3\", temperature=0)\n    # 2. Bind the fetched tools to the LLM\n    llm_with_tools = llm.bind_tools(tools)\n    # --- Nodes ---\n    async def tool_agent(state: AgentState):\n        messages = [HumanMessage(content=state[\"input\"])]\n        response = await llm_with_tools.ainvoke(messages)\n        # Check if the LLM wants to call a tool",
+        "detail": "client.graph",
+        "documentation": {}
+    },
+    {
+        "label": "MCPClientService",
+        "kind": 6,
+        "importPath": "client.mcp_client",
+        "description": "client.mcp_client",
+        "peekOfCode": "class MCPClientService:\n    def __init__(self):\n        self.session = None\n        self.exit_stack = AsyncExitStack()\n    async def connect(self):\n        # 1. Start the server process\n        server_params = StdioServerParameters(\n            command=\"uv\", \n            args=[\"run\", \"mcp_server/server.py\"], \n            env=os.environ.copy()",
+        "detail": "client.mcp_client",
+        "documentation": {}
+    },
+    {
+        "label": "Query",
+        "kind": 6,
+        "importPath": "host.app",
+        "description": "host.app",
+        "peekOfCode": "class Query(BaseModel):\n    message: str\n@api.post(\"/chat\")\nasync def chat(q: Query):\n    # Use the agent stored in app.state\n    result = await app.state.agent.ainvoke({\"input\": q.message})\n    return {\"response\": result[\"output\"]}",
+        "detail": "host.app",
+        "documentation": {}
+    },
+    {
+        "label": "app",
+        "kind": 5,
+        "importPath": "host.app",
+        "description": "host.app",
+        "peekOfCode": "app = FastAPI(title=\"MCP Host App\")\n# Global service instance\nmcp_service = MCPClientService()\n@asynccontextmanager\nasync def lifespan(app: FastAPI):\n    # --- Startup ---\n    await mcp_service.connect()\n    # Fetch tools and build the graph dynamically\n    tools = await mcp_service.get_langchain_tools()\n    app.state.agent = create_graph(tools)",
+        "detail": "host.app",
+        "documentation": {}
+    },
+    {
+        "label": "mcp_service",
+        "kind": 5,
+        "importPath": "host.app",
+        "description": "host.app",
+        "peekOfCode": "mcp_service = MCPClientService()\n@asynccontextmanager\nasync def lifespan(app: FastAPI):\n    # --- Startup ---\n    await mcp_service.connect()\n    # Fetch tools and build the graph dynamically\n    tools = await mcp_service.get_langchain_tools()\n    app.state.agent = create_graph(tools)\n    yield\n    # --- Shutdown ---",
+        "detail": "host.app",
+        "documentation": {}
+    },
+    {
+        "label": "api",
+        "kind": 5,
+        "importPath": "host.app",
+        "description": "host.app",
+        "peekOfCode": "api = FastAPI(title=\"MCP Host App\", lifespan=lifespan)\nclass Query(BaseModel):\n    message: str\n@api.post(\"/chat\")\nasync def chat(q: Query):\n    # Use the agent stored in app.state\n    result = await app.state.agent.ainvoke({\"input\": q.message})\n    return {\"response\": result[\"output\"]}",
+        "detail": "host.app",
+        "documentation": {}
+    },
+    {
+        "label": "say_hello",
+        "kind": 2,
+        "importPath": "mcp_server.server",
+        "description": "mcp_server.server",
+        "peekOfCode": "def say_hello(name: str = \"there\") -> str:\n    return f\"Hello {name}!\"\n@mcp.tool()\ndef say_goodbye() -> str:\n    return \"Goodbye, have a great day!\"\n@mcp.tool()\ndef dot_product(a: float, b: float) -> float:\n    return a * b\n@mcp.tool()\ndef sum_numbers(a: float, b: float) -> float:",
+        "detail": "mcp_server.server",
+        "documentation": {}
+    },
+    {
+        "label": "say_goodbye",
+        "kind": 2,
+        "importPath": "mcp_server.server",
+        "description": "mcp_server.server",
+        "peekOfCode": "def say_goodbye() -> str:\n    return \"Goodbye, have a great day!\"\n@mcp.tool()\ndef dot_product(a: float, b: float) -> float:\n    return a * b\n@mcp.tool()\ndef sum_numbers(a: float, b: float) -> float:\n    return a + b\nif __name__ == \"__main__\":\n    mcp.run(transport=\"stdio\")",
+        "detail": "mcp_server.server",
+        "documentation": {}
+    },
+    {
+        "label": "dot_product",
+        "kind": 2,
+        "importPath": "mcp_server.server",
+        "description": "mcp_server.server",
+        "peekOfCode": "def dot_product(a: float, b: float) -> float:\n    return a * b\n@mcp.tool()\ndef sum_numbers(a: float, b: float) -> float:\n    return a + b\nif __name__ == \"__main__\":\n    mcp.run(transport=\"stdio\")",
+        "detail": "mcp_server.server",
+        "documentation": {}
+    },
+    {
+        "label": "sum_numbers",
+        "kind": 2,
+        "importPath": "mcp_server.server",
+        "description": "mcp_server.server",
+        "peekOfCode": "def sum_numbers(a: float, b: float) -> float:\n    return a + b\nif __name__ == \"__main__\":\n    mcp.run(transport=\"stdio\")",
+        "detail": "mcp_server.server",
+        "documentation": {}
+    },
+    {
+        "label": "mcp",
+        "kind": 5,
+        "importPath": "mcp_server.server",
+        "description": "mcp_server.server",
+        "peekOfCode": "mcp = FastMCP(\"utility-server\")\n@mcp.tool()\ndef say_hello(name: str = \"there\") -> str:\n    return f\"Hello {name}!\"\n@mcp.tool()\ndef say_goodbye() -> str:\n    return \"Goodbye, have a great day!\"\n@mcp.tool()\ndef dot_product(a: float, b: float) -> float:\n    return a * b",
+        "detail": "mcp_server.server",
+        "documentation": {}
+    },
+    {
+        "label": "main",
+        "kind": 2,
+        "importPath": "main",
+        "description": "main",
+        "peekOfCode": "def main():\n    URL = \"http://localhost:8000/chat\"\n    while True:\n        q = input(\"You: \")\n        if q.lower() == \"exit\":\n            break\n        res = requests.post(URL, json={\"message\": q})\n        print(\"Bot:\", res.json()[\"response\"], \"\\n\")\nif __name__ == \"__main__\":\n    main()",
+        "detail": "main",
+        "documentation": {}
+    }
+]
